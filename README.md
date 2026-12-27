@@ -16,7 +16,6 @@ A complete Business Intelligence pipeline for a university library: two raw cata
 - [Getting started](#getting-started)
 - [Project structure](#project-structure)
 - [Limitations and future work](#limitations-and-future-work)
-- [Team](#team)
 
 ## Overview
 
